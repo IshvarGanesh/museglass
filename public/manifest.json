@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "MuseGlass",
+  "description": "Capture publicly available MuseScore sheet music as PDFs.",
+  "version": "1.1.3",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "tabs", "scripting", "downloads", "storage", "offscreen"],
+  "host_permissions": ["*://musescore.com/*", "*://*.musescore.com/*"],
+  "background": { "service_worker": "background/service-worker.js", "type": "module" },
+  "icons": {
+    "16": "icons/museglass-16.png",
+    "32": "icons/museglass-32.png",
+    "48": "icons/museglass-48.png",
+    "128": "icons/museglass-128.png"
+  },
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "MuseGlass",
+    "default_icon": { "16": "icons/museglass-16.png", "32": "icons/museglass-32.png" }
+  }
+}
